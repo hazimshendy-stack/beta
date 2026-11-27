@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Al-Arqam",
+  "release": "0.01",
+  "sourceMetadata": {
+    "surahNumber": 1,
+    "surahNameAr": "الفاتحة",
+    "surahNameEn": "Al-Fatiha",
+    "ayahRange": [1, 5],
+    "tafsirLabelAr": "التفسير الميسر",
+    "tafsirLabelEn": "Tafsir al-Muyassar",
+    "sourceLocale": "ar",
+    "provenance": "Arabic text supplied by the project owner for this prototype; verify against the intended authoritative edition before public scholarly use.",
+    "verificationStatus": "owner_supplied_unverified"
+  },
+  "verses": [
+    {
+      "id": "quran:1:1",
+      "surahNumber": 1,
+      "surahNameAr": "الفاتحة",
+      "surahNameEn": "Al-Fatiha",
+      "ayahNumber": 1,
+      "textUthmaniAr": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَـٰنِ ٱلرَّحِیمِ (١)",
+      "tafsirParagraphsAr": [
+        "سورة الفاتحة سميت هذه السورة بالفاتحة; لأنه يفتتح بها القرآن العظيم، وتسمى المثاني; لأنها تقرأ في كل ركعة، ولها أسماء أخر.",
+        "أبتدئ قراءة القرآن باسم الله مستعينا به، (اللهِ) علم على الرب -﵎- المعبود بحق دون سواه، وهو أخص أسماء الله تعالى، ولا يسمى به غيره سبحانه.",
+        "(الرَّحْمَنِ) ذي الرحمة العامة الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ) بالمؤمنين، وهما اسمان من أسماء الله تعالى، يتضمنان إثبات صفة الرحمة لله تعالى كما يليق بجلاله."
+      ],
+      "tafsirStatus": "source_original"
+    },
+    {
+      "id": "quran:1:2",
+      "surahNumber": 1,
+      "surahNameAr": "الفاتحة",
+      "surahNameEn": "Al-Fatiha",
+      "ayahNumber": 2,
+      "textUthmaniAr": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَـٰلَمِینَ (٢)",
+      "tafsirParagraphsAr": [
+        "الثناء على الله بصفاته التي كلُّها أوصاف كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية، وفي ضمنه أَمْرٌ لعباده أن يحمدوه، فهو المستحق له وحده، وهو سبحانه المنشئ للخلق، القائم بأمورهم، المربي لجميع خلقه بنعمه، ولأوليائه بالإيمان والعمل الصالح."
+      ],
+      "tafsirStatus": "source_original"
+    },
+    {
+      "id": "quran:1:3",
+      "surahNumber": 1,
+      "surahNameAr": "الفاتحة",
+      "surahNameEn": "Al-Fatiha",
+      "ayahNumber": 3,
+      "textUthmaniAr": "ٱلرَّحۡمَـٰنِ ٱلرَّحِیمِ (٣)",
+      "tafsirParagraphsAr": [
+        "(الرَّحْمَنِ) ذي الرحمة العامة الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ)، بالمؤمنين، وهما اسمان من أسماء الله تعالى."
+      ],
+      "tafsirStatus": "source_original"
+    },
+    {
+      "id": "quran:1:4",
+      "surahNumber": 1,
+      "surahNameAr": "الفاتحة",
+      "surahNameEn": "Al-Fatiha",
+      "ayahNumber": 4,
+      "textUthmaniAr": "مَـٰلِكِ یَوۡمِ ٱلدِّینِ (٤)",
+      "tafsirParagraphsAr": [
+        "وهو سبحانه وحده مالك يوم القيامة، وهو يوم الجزاء على الأعمال.",
+        "وفي قراءة المسلم لهذه الآية في كل ركعة من صلواته تذكير له باليوم الآخر، وحثٌّ له على الاستعداد بالعمل الصالح، والكف عن المعاصي والسيئات."
+      ],
+      "tafsirStatus": "source_original"
+    },
+    {
+      "id": "quran:1:5",
+      "surahNumber": 1,
+      "surahNameAr": "الفاتحة",
+      "surahNameEn": "Al-Fatiha",
+      "ayahNumber": 5,
+      "textUthmaniAr": "إِیَّاكَ نَعۡبُدُ وَإِیَّاكَ نَسۡتَعِینُ (٥)",
+      "tafsirParagraphsAr": [
+        "إنا نخصك وحدك بالعبادة، ونستعين بك وحدك في جميع أمورنا، فالأمر كله بيدك، لا يملك منه أحد مثقال ذرة.",
+        "وفي هذه الآية دليل على أن العبد لا يجوز له أن يصرف شيئًا من أنواع العبادة كالدعاء والاستغاثة والذبح والطواف إلا لله وحده، وفيها شفاء القلوب من داء التعلق بغير الله، ومن أمراض الرياء والعجب، والكبرياء."
+      ],
+      "tafsirStatus": "source_original"
+    }
+  ]
+}

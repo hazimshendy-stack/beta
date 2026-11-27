@@ -1,0 +1,32 @@
+{
+  "name": "al-arqam",
+  "version": "0.1.4",
+  "private": true,
+  "description": "Al-Arqam (الأرقم) — Release 0.1.4: Complete Chatbot UX + CSS Redesign",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/amiri-quran": "^5.3.0",
+    "@fontsource/playpen-sans-arabic": "^5.3.0",
+    "@fontsource/squada-one": "^5.3.0",
+    "@fontsource/tajawal": "^5.3.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

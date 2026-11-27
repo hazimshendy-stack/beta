@@ -1,0 +1,453 @@
+{
+  "schemaVersion": "1.0",
+  "project": "Al-Arqam",
+  "release": "0.01",
+  "source": "Appendix A — owner-supplied Arabic Tafsir al-Muyassar text",
+  "translationPolicy": "Prewritten project-owner-approved renderings embedded in this master prompt. The implementation agent must copy these strings exactly and must not translate, paraphrase, expand, summarize, correct, or generate alternatives.",
+  "approvalScope": "Approved by the project owner for inclusion in Al-Arqam Release 0.01; this does not claim independent scholarly certification.",
+  "status": "owner_approved",
+  "locales": {
+    "ar-EG": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "السورة دي اتسمّت الفاتحة لأنها بيبدأ بيها القرآن العظيم، وبتتسمّى المثاني لأنها بتتقرأ في كل ركعة، وليها أسماء تانية كمان.",
+            "أبدأ قراءة القرآن باسم الله وأنا مستعين بيه. و(الله) اسم عَلَم على الرب جلّ جلاله، المعبود بحق وحده من غير سواه، وده أخص أسماء الله تعالى، ومحدش بيتسمّى بيه غيره سبحانه.",
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعت كل الخلق، و(الرَّحِيم) الذي يرحم المؤمنين. والاتنين من أسماء الله تعالى، وبيثبتوا صفة الرحمة لله تعالى بالكيفية اللي تليق بجلاله."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "الثناء على الله بصفاته اللي كلها صفات كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية. والمعنى ده فيه أمر لعباده إنهم يحمدوه؛ لأنه وحده المستحق للحمد. وهو سبحانه اللي أنشأ الخلق، والقائم بتدبير أمورهم، واللي بيربّي كل خلقه بنعمه، وبيخص أولياءه بالتربية بالإيمان والعمل الصالح."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعت كل الخلق، و(الرَّحِيم) الذي يرحم المؤمنين، والاتنين من أسماء الله تعالى."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "وهو سبحانه وحده مالك يوم القيامة، واليوم ده هو يوم الجزاء على الأعمال.",
+            "وقراءة المسلم للآية دي في كل ركعة من صلاته بتفكّره باليوم الآخر، وبتحثّه إنه يستعد له بالعمل الصالح، ويكفّ عن المعاصي والسيئات."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "إحنا بنخصّك وحدك بالعبادة، وبنستعين بيك وحدك في كل أمورنا؛ فالأمر كله بإيدك، ومفيش حد يملك منه حتى مثقال ذرة.",
+            "والآية دي دليل على إن العبد ما يجوزش يصرف أي نوع من أنواع العبادة، زي الدعاء والاستغاثة والذبح والطواف، لغير الله؛ إنما تكون لله وحده. وفيها شفاء للقلوب من داء التعلّق بغير الله، ومن أمراض الرياء والإعجاب بالنفس والكِبر."
+          ]
+        }
+      }
+    },
+    "ar-LB": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "سُمّيت هالسورة بالفاتحة لأنّ القرآن العظيم بيُفتتح فيها، وبتتسمّى كمان المثاني لأنّها بتنقرأ بكل ركعة، وإلها أسماء تانية كمان.",
+            "ببلّش قراءة القرآن باسم الله وبستعين فيه. و(الله) هو الاسم العَلَم للرب جلّ جلاله، المعبود بحق وحده من دون سواه، وهو أخصّ أسماء الله تعالى، وما حدا بيتسمّى فيه غيره سبحانه.",
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعت كل الخلق، و(الرَّحِيم) الذي يرحم المؤمنين. وهما اسمان من أسماء الله تعالى، وبيثبتوا صفة الرحمة لله تعالى بما يليق بجلاله."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "الثناء على الله بصفاته اللي كلّها صفات كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية. وبهالمعنى أمر لعباده إنهم يحمدوه، فهو وحده المستحق للحمد. وهو سبحانه خالق الخلق، والقائم بتدبير أمورهم، والمربّي لكل خلقه بنعمه، والمربّي لأوليائه بالإيمان والعمل الصالح."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعت كل الخلق، و(الرَّحِيم) الذي يرحم المؤمنين، وهما اسمان من أسماء الله تعالى."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "وهو سبحانه وحده مالك يوم القيامة، وهو اليوم اللي بيكون فيه الجزاء على الأعمال.",
+            "وقراءة المسلم لهالآية بكل ركعة من صلاته بتذكّره باليوم الآخر، وبتحثّه يستعدّ إله بالعمل الصالح، ويكفّ عن المعاصي والسيئات."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "نحن منخصّك وحدك بالعبادة، ومنستعين فيك وحدك بكل أمورنا؛ فالأمر كلّه بإيدك، وما حدا بيملك منه حتى مقدار ذرّة.",
+            "وبهالآية دليل إنّ العبد ما بيجوز يوجّه أي نوع من العبادة، مثل الدعاء والاستغاثة والذبح والطواف، لغير الله وحده. وفيها شفاء للقلوب من مرض التعلّق بغير الله، ومن أمراض الرياء والإعجاب بالنفس والكبرياء."
+          ]
+        }
+      }
+    },
+    "ar-SA": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "سُمّيت هالسورة بالفاتحة لأنها يُفتتح بها القرآن العظيم، وتُسمّى المثاني لأنها تُقرأ في كل ركعة، ولها أسماء ثانية بعد.",
+            "أبدأ قراءة القرآن باسم الله مستعينًا به. و(الله) هو الاسم العَلَم للرب جلّ جلاله، المعبود بحق دون سواه، وهو أخص أسماء الله تعالى، ولا يُسمّى به غيره سبحانه.",
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعت جميع الخلق، و(الرَّحِيم) الذي يرحم المؤمنين. وهما اسمان من أسماء الله تعالى، ويتضمنان إثبات صفة الرحمة لله تعالى على الوجه اللي يليق بجلاله."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "الثناء على الله بصفاته اللي كلها صفات كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية. ويدخل في هذا أمر الله لعباده إنهم يحمدونه، فهو وحده المستحق للحمد. وهو سبحانه خالق الخلق، والقائم على تدبير شؤونهم، والمربّي لجميع خلقه بنعمه، والمربّي لأوليائه بالإيمان والعمل الصالح."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعت جميع الخلق، و(الرَّحِيم) الذي يرحم المؤمنين، وهما اسمان من أسماء الله تعالى."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "وهو سبحانه وحده مالك يوم القيامة، وهو يوم الجزاء على الأعمال.",
+            "وقراءة المسلم لهالآية في كل ركعة من صلاته تذكّره باليوم الآخر، وتحفّزه يستعد له بالعمل الصالح، ويكفّ عن المعاصي والسيئات."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "نخصّك وحدك بالعبادة، ونستعين بك وحدك في جميع أمورنا؛ فالأمر كله بيدك، ولا يملك أحد منه حتى مثقال ذرّة.",
+            "وفي هالآية دليل على أن العبد ما يجوز له يصرف أي نوع من أنواع العبادة، مثل الدعاء والاستغاثة والذبح والطواف، إلا لله وحده. وفيها شفاء للقلوب من داء التعلّق بغير الله، ومن أمراض الرياء والعُجب والكِبر."
+          ]
+        }
+      }
+    },
+    "ar-IQ": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "انسمّت هاي السورة بالفاتحة لأن القرآن العظيم ينفتح بيها، وتنسمّى المثاني لأن تنقري بكل ركعة، وإلها أسماء ثانية همين.",
+            "أبدي قراءة القرآن باسم الله وأستعين بيه. و(الله) اسم عَلَم للرب جلّ جلاله، المعبود بحق وحده من دون غيره، وهو أخص أسماء الله تعالى، وما ينسمّى بيه غيره سبحانه.",
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي شملت كل الخلق، و(الرَّحِيم) الذي يرحم المؤمنين. وهنّ اسمان من أسماء الله تعالى، ويتضمنن إثبات صفة الرحمة لله تعالى بالشكل اللي يليق بجلاله."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "الثناء على الله بصفاته اللي كلها صفات كمال، وبنعمه الظاهرة والباطنة، الدينية والدنيوية. وضمن هذا أكو أمر لعباده حتى يحمدوه، فهو وحده المستحق للحمد. وهو سبحانه خالق الخلق، والقائم بتدبير أمورهم، والمربّي لكل خلقه بنعمه، والمربّي لأوليائه بالإيمان والعمل الصالح."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي شملت كل الخلق، و(الرَّحِيم) الذي يرحم المؤمنين، وهنّ اسمان من أسماء الله تعالى."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "وهو سبحانه وحده مالك يوم القيامة، وهو اليوم اللي يكون بيه الجزاء على الأعمال.",
+            "وقراءة المسلم لهاي الآية بكل ركعة من صلاته تذكّره باليوم الآخر، وتحثّه حتى يستعد إله بالعمل الصالح، ويبتعد عن المعاصي والسيئات."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "إحنا نخصّك وحدك بالعبادة، ونستعين بيك وحدك بكل أمورنا؛ فالأمر كله بإيدك، وما أحد يملك منه حتى مثقال ذرّة.",
+            "وبهاي الآية دليل على إن العبد ما يجوز يصرف أي نوع من أنواع العبادة، مثل الدعاء والاستغاثة والذبح والطواف، لغير الله وحده. وبيها شفاء للقلوب من مرض التعلّق بغير الله، ومن أمراض الرياء والعُجب والكِبرياء."
+          ]
+        }
+      }
+    },
+    "ar-MA": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "تسمّات هاد السورة بالفاتحة حيثاش كيتفتتح بها القرآن العظيم، وكتسمّى حتى المثاني حيثاش كتتقرا فكل ركعة، وعندها أسامي خرين كذلك.",
+            "كنبدا قراية القرآن باسم الله وكنستاعن به. و(الله) هو الاسم العَلَم ديال الرب جلّ جلاله، المعبود بالحق بوحدو وما كاينش معاه شريك فالعبادة، وهو أخص أسماء الله تعالى، وما كيتسمّاش به حتى واحد غيره سبحانه.",
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعات جميع الخلق، و(الرَّحِيم) اللي كيرحم المؤمنين. وهما جوج من أسماء الله تعالى، وكيثبتو صفة الرحمة لله تعالى بالطريقة اللي كتليق بجلاله."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "الثناء على الله بصفاتو اللي كلها صفات الكمال، وبالنعم ديالو الظاهرة والباطنة، الدينية والدنيوية. وداخل فهاد المعنى أمر لعبادو باش يحمدوه، حيث هو وحدو اللي كيستحق الحمد. وهو سبحانه اللي خلق الخلق، والقائم بتدبير أمورهم، والمربّي لجميع خلقو بنعمو، والمربّي لأوليائو بالإيمان والعمل الصالح."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمَن) صاحب الرحمة العامة اللي وسعات جميع الخلق، و(الرَّحِيم) اللي كيرحم المؤمنين، وهما جوج من أسماء الله تعالى."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "وهو سبحانه بوحدو مالك يوم القيامة، وهو النهار ديال الجزاء على الأعمال.",
+            "وقراية المسلم لهاد الآية فكل ركعة من صلاتو كتفكّرو باليوم الآخر، وكتحثّو يوجّد ليه بالعمل الصالح، ويحبس على المعاصي والسيئات."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "كنخصّوك بوحدك بالعبادة، وكنطلبو العون منك بوحدك فگاع أمورنا؛ فالأمر كامل بيدك، وما كاين حتى واحد كيملك منّو حتى مثقال ذرّة.",
+            "وفهاد الآية دليل على أن العبد ما يجوزش يوجّه حتى نوع من أنواع العبادة، بحال الدعاء والاستغاثة والذبح والطواف، لشي حد غير الله بوحدو. وفيها شفاء للقلوب من مرض التعلّق بغير الله، ومن أمراض الرياء والعُجب والكبرياء."
+          ]
+        }
+      }
+    },
+    "ar-SD": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "اتسمّت السورة دي بالفاتحة لأنها بيبدأ بيها القرآن العظيم، وبتتسمّى المثاني لأنها بتتقرا في كل ركعة، وليها أسماء تانية برضو.",
+            "ببدأ قراية القرآن باسم الله وبستعين بيهو. و(الله) اسم عَلَم للرب جلّ جلاله، المعبود بالحق براهو وما في غيرو، وهو أخص أسماء الله تعالى، وما بتسمّى بيهو زول غيرو سبحانه.",
+            "(الرَّحْمَن) صاحب الرحمة العامة الواسعة لكل الخلق، و(الرَّحِيم) البيرحم المؤمنين. وهنّ اسمين من أسماء الله تعالى، وفيهن إثبات صفة الرحمة لله تعالى بالصورة البتليق بجلالو."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "الثناء على الله بصفاتو الكلّها صفات كمال، وبنعمو الظاهرة والباطنة، الدينية والدنيوية. والمعنى ده فيهو أمر لعبادو إنهم يحمدوه، لأنه هو البستحق الحمد براهو. وهو سبحانه الخالق للخلق، والقائم بتدبير أمورهم، والمربّي كل خلقو بنعمو، والمربّي أولياءه بالإيمان والعمل الصالح."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمَن) صاحب الرحمة العامة الواسعة لكل الخلق، و(الرَّحِيم) البيرحم المؤمنين، وهنّ اسمين من أسماء الله تعالى."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "وهو سبحانه براهو مالك يوم القيامة، وهو يوم الجزاء على الأعمال.",
+            "وقراية المسلم للآية دي في كل ركعة من صلاتو بتذكّرو باليوم الآخر، وبتحثّو يستعد ليهو بالعمل الصالح، ويكفّ من المعاصي والسيئات."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "نحن بنخصّك إنت براَك بالعبادة، وبنستعين بيك إنت براَك في كل أمورنا؛ فالأمر كلو في يدك، وما في زول بملك منو حتى قدر ذرّة.",
+            "والآية دي دليل على إنو العبد ما يجوز يصرف أي نوع من أنواع العبادة، زي الدعاء والاستغاثة والذبح والطواف، لغير الله براهو. وفيها شفاء للقلوب من مرض التعلّق بغير الله، ومن أمراض الرياء والعُجب والكبرياء."
+          ]
+        }
+      }
+    },
+    "en": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "This Surah is called Al-Fatihah (The Opening) because the Noble Qur’an is opened with it. It is also called Al-Mathani (the Oft-Repeated), because it is recited in every unit of prayer (rak‘ah). It has other names as well.",
+            "I begin reciting the Qur’an in the name of Allah, seeking His help. “Allah” is the proper name of the Lord—may He be exalted—the One who alone is truly worthy of worship. It is the most specific of the names of Allah Most High, and no one besides Him is given this name, glory be to Him.",
+            "Al-Rahman is the One whose universal mercy encompasses all creation. Al-Raheem is the One who shows mercy to the believers. Both are names of Allah Most High, and they affirm the attribute of mercy for Allah in a manner befitting His majesty."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "Praise of Allah for His attributes, all of which are attributes of perfection, and for His apparent and hidden blessings, both religious and worldly. This praise also includes a command to His servants to praise Him, for He alone deserves it. He, glory be to Him, brought creation into existence, manages their affairs, nurtures all His creation through His blessings, and nurtures His close servants through faith and righteous deeds."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "Al-Rahman is the One whose universal mercy encompasses all creation, and Al-Raheem is the One who shows mercy to the believers. Both are names of Allah Most High."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "He alone, glory be to Him, is the Owner and Master of the Day of Resurrection; it is the Day when people are recompensed for their deeds.",
+            "When a Muslim recites this verse in every unit of prayer, it reminds them of the Hereafter and urges them to prepare for it through righteous deeds and to refrain from sins and evil actions."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "We devote worship exclusively to You, and we seek help exclusively from You in all our affairs. Every matter is in Your hand, and no one possesses even the weight of an atom of it.",
+            "This verse is evidence that a servant may not direct any form of worship—such as supplication, seeking rescue, sacrifice, or ritual circumambulation—to anyone other than Allah; all of it must be for Allah alone. It contains a healing for hearts from the disease of attachment to anyone other than Allah, and from the diseases of showing off, self-admiration, and arrogance."
+          ]
+        }
+      }
+    },
+    "fr": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "Cette sourate est appelée Al-Fatiha (« L’Ouverture »), car c’est par elle que commence le Noble Coran. Elle est également appelée Al-Mathani (« les versets souvent répétés »), car elle est récitée à chaque unité de prière (rak‘a). Elle porte aussi d’autres noms.",
+            "Je commence la récitation du Coran au nom d’Allah, en sollicitant Son aide. « Allah » est le nom propre du Seigneur — exalté soit-Il —, Celui qui seul mérite véritablement l’adoration. C’est le plus spécifique des noms d’Allah, et nul autre que Lui ne porte ce nom, gloire à Lui.",
+            "Al-Rahman désigne Celui dont la miséricorde générale englobe toute la création. Al-Rahim désigne Celui qui fait miséricorde aux croyants. Ces deux noms font partie des noms d’Allah Très-Haut et affirment l’attribut de miséricorde d’Allah d’une manière qui sied à Sa majesté."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "La louange adressée à Allah pour Ses attributs, qui sont tous des attributs de perfection, ainsi que pour Ses bienfaits apparents et cachés, religieux et mondains. Cette louange comporte également un ordre adressé à Ses serviteurs de Le louer, car Lui seul en est digne. Il est, exalté soit-Il, Celui qui a créé les êtres, qui administre leurs affaires, qui prend soin de toute Sa création par Ses bienfaits et qui prend soin de Ses proches serviteurs par la foi et les bonnes œuvres."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "Al-Rahman désigne Celui dont la miséricorde générale englobe toute la création, et Al-Rahim Celui qui fait miséricorde aux croyants. Ces deux noms font partie des noms d’Allah Très-Haut."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "Allah seul, exalté soit-Il, est le Maître du Jour de la Résurrection, jour où les œuvres seront rétribuées.",
+            "La récitation de ce verset par le musulman à chaque unité de sa prière lui rappelle l’au-delà et l’incite à s’y préparer par les bonnes œuvres, ainsi qu’à s’abstenir des péchés et des mauvaises actions."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "C’est à Toi seul que nous réservons l’adoration, et c’est auprès de Toi seul que nous cherchons de l’aide dans toutes nos affaires. Toute chose est entre Tes mains, et personne n’en possède ne serait-ce que le poids d’un atome.",
+            "Ce verset prouve que le serviteur ne peut consacrer aucune forme d’adoration — comme l’invocation, le fait d’appeler au secours, le sacrifice ou les circumambulations rituelles — à qui que ce soit en dehors d’Allah : elles doivent être vouées à Allah seul. Il apporte aux cœurs un remède contre le mal de l’attachement à autre qu’Allah, ainsi que contre l’ostentation, l’admiration de soi et l’orgueil."
+          ]
+        }
+      }
+    },
+    "es": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "Esta sura recibe el nombre de Al-Fatiha («La Apertura») porque con ella se inicia el Noble Corán. También se llama Al-Mathani («las repetidas»), porque se recita en cada unidad de la oración (rak‘a). Además, tiene otros nombres.",
+            "Comienzo la recitación del Corán en el nombre de Allah, buscando Su ayuda. «Allah» es el nombre propio del Señor —glorificado sea—, el Único que merece ser adorado con pleno derecho. Es el más específico de los nombres de Allah, y nadie aparte de Él recibe este nombre, glorificado sea.",
+            "Al-Rahman es Aquel cuya misericordia general abarca a toda la creación. Al-Rahim es Aquel que tiene misericordia de los creyentes. Ambos son nombres de Allah, el Altísimo, y afirman el atributo de la misericordia de Allah de una manera acorde con Su majestad."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "La alabanza a Allah por Sus atributos, que son todos atributos de perfección, y por Sus favores manifiestos y ocultos, tanto religiosos como mundanos. Esta alabanza incluye también una orden a Sus siervos para que Lo alaben, pues solo Él merece esa alabanza. Él, glorificado sea, es Quien dio origen a la creación, Quien se ocupa de sus asuntos, Quien cuida de toda Su creación mediante Sus favores y Quien cuida de Sus siervos cercanos mediante la fe y las obras rectas."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "Al-Rahman es Aquel cuya misericordia general abarca a toda la creación, y Al-Rahim es Aquel que tiene misericordia de los creyentes. Ambos son nombres de Allah, el Altísimo."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "Él solo, glorificado sea, es el Dueño del Día de la Resurrección, el día en que se recompensarán las obras.",
+            "La recitación de este versículo por parte del musulmán en cada unidad de su oración le recuerda la Otra Vida y lo exhorta a prepararse para ella mediante las buenas obras y a abstenerse de los pecados y las malas acciones."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "A Ti solo dedicamos la adoración, y solo a Ti pedimos ayuda en todos nuestros asuntos. Todo asunto está en Tus manos, y nadie posee de él ni siquiera el peso de una partícula.",
+            "Este versículo demuestra que el siervo no puede dedicar ninguna forma de adoración —como la súplica, pedir auxilio, el sacrificio o la circunvalación ritual— a nadie que no sea Allah; toda ella debe dirigirse únicamente a Allah. En él hay una cura para los corazones frente a la enfermedad de apegarse a alguien distinto de Allah, y frente a las enfermedades de la ostentación, la admiración de uno mismo y la soberbia."
+          ]
+        }
+      }
+    },
+    "tr": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "Bu sureye Fâtiha adı verilmiştir; çünkü Yüce Kur’an onunla açılır. Her rekâtta okunduğu için Mesânî adıyla da anılır. Bunun dışında başka isimleri de vardır.",
+            "Kur’an okumaya Allah’ın adıyla başlar ve O’ndan yardım dilerim. “Allah”, yüce Rabbin özel ismidir; hak olarak ibadete yalnızca O layıktır, O’ndan başka hiçbir varlık buna layık değildir. Bu, Allah Teâlâ’nın en özel ismidir ve O’ndan başkasına bu isim verilmez; O her türlü eksiklikten münezzehtir.",
+            "Er-Rahmân, rahmeti bütün yaratılmışları kuşatan demektir. Er-Rahîm ise müminlere merhamet eden demektir. Bu ikisi Allah Teâlâ’nın isimlerindendir ve Allah’ın rahmet sıfatını O’nun yüceliğine yaraşır biçimde ifade eder."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "Allah’a, tamamı mükemmellik nitelikleri olan sıfatları ve dinî-dünyevî, açık-gizli nimetleri sebebiyle hamdetmektir. Bu hamdin içinde kullarına Kendisine hamdetmelerini emreden bir anlam da vardır; çünkü hamde yalnızca O layıktır. O, eksikliklerden münezzehtir; yaratılmışları var eden, onların işlerini yöneten, bütün yaratılmışlarını nimetleriyle yetiştiren ve yakın kullarını iman ve salih amelle yetiştirendir."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "Er-Rahmân, rahmeti bütün yaratılmışları kuşatan; Er-Rahîm ise müminlere merhamet eden demektir. Bu ikisi Allah Teâlâ’nın isimlerindendir."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "Kıyamet gününün sahibi yalnızca O’dur. O gün, yapılan amellerin karşılığının verileceği gündür.",
+            "Müslümanın bu ayeti namazının her rekâtında okuması ona ahireti hatırlatır; salih amellerle o güne hazırlanmasını, günahlardan ve kötülüklerden uzak durmasını teşvik eder."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "Yalnız Sana ibadet eder ve bütün işlerimizde yalnız Senden yardım dileriz. Her iş Senin elindedir; hiç kimse ondan zerre ağırlığınca bir şeye bile sahip değildir.",
+            "Bu ayet, kulun dua etmek, yardım için yakarmak, kurban kesmek ve tavaf etmek gibi hiçbir ibadet türünü Allah’tan başkasına yöneltemeyeceğine delildir; bütün ibadet yalnız Allah’a yapılmalıdır. Ayette, kalpleri Allah’tan başkasına bağlanma hastalığından ve gösteriş, kendini beğenme ve kibir hastalıklarından iyileştiren bir şifa vardır."
+          ]
+        }
+      }
+    },
+    "ur": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "اس سورت کو فاتحہ کہا جاتا ہے، کیونکہ عظیم قرآن کا آغاز اسی سے ہوتا ہے۔ اسے مثانی بھی کہا جاتا ہے، کیونکہ یہ ہر رکعت میں پڑھی جاتی ہے، اور اس کے دوسرے نام بھی ہیں۔",
+            "میں اللہ کے نام سے قرآن کی تلاوت شروع کرتا ہوں اور اسی سے مدد طلب کرتا ہوں۔ (اللہ) رب تعالیٰ کا خاص نام ہے، جو حق کے ساتھ عبادت کا مستحق صرف وہی ہے، اس کے سوا کوئی نہیں۔ یہ اللہ تعالیٰ کے ناموں میں سب سے زیادہ خاص ہے، اور اس کے سوا کسی کو یہ نام نہیں دیا جاتا، وہ پاک ہے۔",
+            "(الرَّحْمٰن) وہ ذات ہے جس کی عام رحمت تمام مخلوق کو گھیرے ہوئے ہے، اور (الرَّحِيم) وہ ہے جو مؤمنوں پر رحم فرمانے والا ہے۔ یہ دونوں اللہ تعالیٰ کے نام ہیں اور اللہ تعالیٰ کے لیے رحمت کی صفت ثابت کرتے ہیں، اس شان کے مطابق جو اس کے جلال کے لائق ہے۔"
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "اللہ کی ان صفات کے ساتھ اس کی تعریف و ثنا کرنا جو سب کی سب کمال کی صفات ہیں، اور اس کی ظاہری و باطنی، دینی و دنیاوی نعمتوں کے ساتھ اس کی حمد کرنا۔ اس میں اس کے بندوں کے لیے یہ حکم بھی شامل ہے کہ وہ اس کی حمد کریں، کیونکہ حمد کا مستحق صرف وہی ہے۔ وہ پاک ہے، اسی نے مخلوق کو پیدا کیا، ان کے معاملات کی تدبیر کرتا ہے، اپنی نعمتوں کے ذریعے تمام مخلوق کی پرورش کرتا ہے، اور اپنے مقرب بندوں کی ایمان اور نیک عمل کے ذریعے پرورش کرتا ہے۔"
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "(الرَّحْمٰن) وہ ذات ہے جس کی عام رحمت تمام مخلوق کو گھیرے ہوئے ہے، اور (الرَّحِيم) وہ ہے جو مؤمنوں پر رحم فرمانے والا ہے۔ یہ دونوں اللہ تعالیٰ کے ناموں میں سے ہیں۔"
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "اور وہ پاک ذات ہی اکیلی قیامت کے دن کی مالک ہے، اور وہی اعمال کی جزا کا دن ہے۔",
+            "مسلمان کا اپنی نماز کی ہر رکعت میں اس آیت کو پڑھنا اسے آخرت کی یاد دلاتا ہے، اور نیک اعمال کے ذریعے اس دن کی تیاری کرنے اور گناہوں اور برے کاموں سے رکنے کی ترغیب دیتا ہے۔"
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "ہم صرف تیری ہی عبادت کرتے ہیں اور اپنے تمام معاملات میں صرف تجھ ہی سے مدد مانگتے ہیں؛ تمام معاملہ تیرے ہی ہاتھ میں ہے، اور کوئی بھی اس میں ذرہ برابر بھی اختیار نہیں رکھتا۔",
+            "اس آیت میں دلیل ہے کہ بندے کے لیے عبادت کی کسی بھی قسم، مثلاً دعا، فریاد رسی طلب کرنا، ذبح کرنا اور طواف کرنا، اللہ کے سوا کسی اور کے لیے کرنا جائز نہیں؛ یہ سب صرف اللہ ہی کے لیے ہونا چاہیے۔ اس آیت میں دلوں کے لیے اللہ کے سوا کسی اور سے وابستہ ہونے کی بیماری، ریاکاری، خود پسندی اور تکبر کی بیماریوں سے شفا ہے۔"
+          ]
+        }
+      }
+    },
+    "id": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "Surah ini dinamakan Al-Fatihah (Pembukaan) karena Al-Qur’an yang agung dibuka dengannya. Surah ini juga dinamakan Al-Matsani (yang diulang-ulang), karena dibaca pada setiap rakaat salat. Surah ini memiliki nama-nama lainnya.",
+            "Aku memulai membaca Al-Qur’an dengan nama Allah seraya memohon pertolongan-Nya. “Allah” adalah nama khusus bagi Rabb Yang Mahatinggi, satu-satunya yang berhak disembah dengan benar, tidak ada selain-Nya. Nama ini merupakan nama Allah yang paling khusus dan tidak diberikan kepada siapa pun selain Dia. Mahasuci Dia.",
+            "Ar-Rahman berarti Zat yang rahmat-Nya bersifat umum dan meliputi seluruh makhluk. Ar-Rahim berarti Zat yang merahmati orang-orang beriman. Keduanya adalah nama-nama Allah Ta’ala dan menetapkan sifat rahmat bagi Allah dengan cara yang sesuai dengan keagungan-Nya."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "Pujian kepada Allah atas sifat-sifat-Nya yang semuanya merupakan sifat kesempurnaan, serta atas nikmat-nikmat-Nya yang tampak maupun tersembunyi, yang berkaitan dengan agama maupun dunia. Di dalam pujian ini juga terkandung perintah kepada hamba-hamba-Nya agar memuji-Nya, karena hanya Dia yang berhak menerimanya. Dia, Mahasuci Dia, yang menciptakan makhluk, mengatur urusan mereka, memelihara seluruh makhluk-Nya dengan nikmat-nikmat-Nya, dan memelihara hamba-hamba pilihan-Nya dengan iman serta amal saleh."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "Ar-Rahman berarti Zat yang rahmat-Nya bersifat umum dan meliputi seluruh makhluk, sedangkan Ar-Rahim berarti Zat yang merahmati orang-orang beriman. Keduanya termasuk nama-nama Allah Ta’ala."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "Hanya Dia, Mahasuci Dia, Pemilik Hari Kiamat, yaitu hari pembalasan atas segala amal perbuatan.",
+            "Bacaan seorang muslim atas ayat ini pada setiap rakaat salatnya mengingatkannya kepada hari akhir, mendorongnya untuk mempersiapkan diri dengan amal saleh, serta menahan diri dari kemaksiatan dan perbuatan buruk."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "Hanya kepada-Mu kami mengkhususkan ibadah, dan hanya kepada-Mu kami memohon pertolongan dalam seluruh urusan kami. Segala urusan berada di tangan-Mu, dan tidak seorang pun memiliki bagian darinya meskipun seberat zarah.",
+            "Ayat ini menjadi dalil bahwa seorang hamba tidak boleh mengarahkan bentuk ibadah apa pun—seperti doa, memohon pertolongan, penyembelihan, dan tawaf—kepada selain Allah; semuanya hanya boleh ditujukan kepada Allah semata. Di dalam ayat ini terdapat penyembuh bagi hati dari penyakit bergantung kepada selain Allah, serta dari penyakit riya, ujub atau mengagumi diri sendiri, dan kesombongan."
+          ]
+        }
+      }
+    },
+    "ms": {
+      "status": "owner_approved",
+      "verses": {
+        "quran:1:1": {
+          "paragraphs": [
+            "Surah ini dinamakan Al-Fatihah (Pembukaan) kerana al-Quran yang agung dimulakan dengannya. Surah ini juga dinamakan Al-Mathani (yang diulang-ulang) kerana dibaca dalam setiap rakaat, dan surah ini mempunyai nama-nama lain.",
+            "Aku memulakan bacaan al-Quran dengan nama Allah sambil memohon pertolongan-Nya. “Allah” ialah nama khas bagi Tuhan, Maha Mulia, yang berhak disembah dengan sebenar-benarnya dan tiada yang lain selain-Nya. Nama ini merupakan nama Allah Taala yang paling khusus dan tidak diberikan kepada sesiapa pun selain-Nya. Maha Suci Dia.",
+            "Ar-Rahman bermaksud Tuhan yang rahmat-Nya bersifat umum dan meliputi seluruh makhluk. Ar-Rahim bermaksud Tuhan yang merahmati orang-orang beriman. Kedua-duanya ialah nama-nama Allah Taala dan menetapkan sifat rahmat bagi Allah dengan cara yang sesuai dengan keagungan-Nya."
+          ]
+        },
+        "quran:1:2": {
+          "paragraphs": [
+            "Pujian kepada Allah atas sifat-sifat-Nya yang semuanya merupakan sifat kesempurnaan, serta atas nikmat-Nya yang zahir dan tersembunyi, yang berkaitan dengan agama dan dunia. Dalam pujian ini turut terkandung perintah kepada hamba-hamba-Nya supaya memuji-Nya, kerana hanya Dia yang berhak menerimanya. Dia, Maha Suci Dia, yang menciptakan makhluk, mengurus segala urusan mereka, memelihara seluruh makhluk-Nya dengan nikmat-Nya, dan memelihara para wali-Nya melalui iman serta amal soleh."
+          ]
+        },
+        "quran:1:3": {
+          "paragraphs": [
+            "Ar-Rahman bermaksud Tuhan yang rahmat-Nya bersifat umum dan meliputi seluruh makhluk, manakala Ar-Rahim bermaksud Tuhan yang merahmati orang-orang beriman. Kedua-duanya ialah nama-nama Allah Taala."
+          ]
+        },
+        "quran:1:4": {
+          "paragraphs": [
+            "Dia sahaja, Maha Suci Dia, Pemilik Hari Kiamat, iaitu hari pembalasan terhadap segala amalan.",
+            "Bacaan seorang Muslim terhadap ayat ini dalam setiap rakaat solatnya mengingatkannya kepada hari akhirat, mendorongnya supaya membuat persediaan dengan amal soleh, dan menahan diri daripada maksiat serta perbuatan buruk."
+          ]
+        },
+        "quran:1:5": {
+          "paragraphs": [
+            "Hanya kepada-Mu kami khususkan segala ibadah, dan hanya kepada-Mu kami memohon pertolongan dalam semua urusan kami. Segala urusan berada dalam kekuasaan-Mu, dan tiada sesiapa pun memiliki daripadanya walaupun seberat zarah.",
+            "Ayat ini menjadi bukti bahawa seseorang hamba tidak boleh mengkhususkan apa-apa bentuk ibadah—seperti doa, memohon pertolongan, penyembelihan dan tawaf—kepada selain Allah; semuanya hendaklah ditujukan kepada Allah sahaja. Dalam ayat ini terdapat penyembuh bagi hati daripada penyakit bergantung kepada selain Allah, serta daripada penyakit riak, rasa kagum terhadap diri sendiri dan kesombongan."
+          ]
+        }
+      }
+    }
+  }
+}

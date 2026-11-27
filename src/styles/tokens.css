@@ -1,0 +1,232 @@
+:root {
+  color-scheme: dark;
+
+  /* Core Black & Charcoal Grayscale Surfaces (Dark Theme Default) */
+  --bg: #070708;
+  --bg-elevated: #0d0d0f;
+  --sidebar: #030304;
+  --surface: #111114;
+  --surface-raised: #17171a;
+  --surface-hover: #202025;
+  --surface-active: #27272d;
+  --surface-verse: #0b0b0d;
+  --header-bg: rgba(7, 7, 8, 0.88);
+
+  /* Achromatic Borders */
+  --border: #26262b;
+  --border-subtle: #19191d;
+  --border-strong: #3e3e46;
+
+  /* Text Hierarchy */
+  --text: #f5f5f7;
+  --text-quran: #f4f4f5;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-subtle: #71717a;
+
+  /* Monochrome White-to-Black Gradient Tokens */
+  --gradient-opacity: 0.75;
+  --brand-gradient: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #e4e4e7 32%,
+    #71717a 72%,
+    #18181b 100%
+  );
+  --brand-gradient-soft: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.03) 60%,
+    rgba(255, 255, 255, 0.01) 100%
+  );
+  --brand-gradient-pill: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #d4d4d8 65%,
+    #a1a1aa 100%
+  );
+  --brand-gradient-text: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #e4e4e7 45%,
+    #8c8c96 100%
+  );
+
+  /* Interactive Contrast */
+  --primary-fg: #070708;
+  --danger-text: #f87171;
+  --danger-border: rgba(248, 113, 113, 0.35);
+  --danger-bg: rgba(248, 113, 113, 0.1);
+  --focus: #f5f5f7;
+
+  /* Typography — SCII Interface Fonts + Dedicated Uthmani Quran Font */
+  --font-sans: 'Playpen Sans Arabic', 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: 'Playpen Sans Arabic', 'Noto Sans', sans-serif;
+  --font-english: 'Squada One', 'Noto Sans', sans-serif;
+  --font-quran: 'Amiri Quran', serif;
+
+  /* Dynamic Scale Tokens (driven by Settings) */
+  --ui-scale: 1;
+  --quran-scale: 1;
+  --chat-max-width: 760px;
+  --msg-gap: 1.55rem;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Layout & Spacing */
+  --sidebar-width: 280px;
+  --header-height: 54px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 140ms;
+  --duration-normal: 220ms;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 12px 32px rgba(0, 0, 0, 0.7);
+}
+
+/* ── Light Theme (Monochrome Grayscale) ────────────────── */
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #fafafa;
+  --bg-elevated: #f4f4f5;
+  --sidebar: #f0f0f2;
+  --surface: #ffffff;
+  --surface-raised: #f4f4f5;
+  --surface-hover: #e8e8ec;
+  --surface-active: #e0e0e6;
+  --surface-verse: #ffffff;
+  --header-bg: rgba(250, 250, 250, 0.9);
+
+  --border: #dcdce2;
+  --border-subtle: #e9e9ee;
+  --border-strong: #b4b4be;
+
+  --text: #09090b;
+  --text-quran: #09090b;
+  --text-secondary: #27272a;
+  --text-muted: #52525b;
+  --text-subtle: #71717a;
+
+  --brand-gradient: linear-gradient(
+    135deg,
+    #09090b 0%,
+    #3f3f46 42%,
+    #a1a1aa 82%,
+    #e4e4e7 100%
+  );
+  --brand-gradient-soft: linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.07) 0%,
+    rgba(0, 0, 0, 0.02) 60%,
+    rgba(0, 0, 0, 0.005) 100%
+  );
+  --brand-gradient-pill: linear-gradient(
+    135deg,
+    #09090b 0%,
+    #27272a 65%,
+    #3f3f46 100%
+  );
+  --brand-gradient-text: linear-gradient(
+    135deg,
+    #09090b 0%,
+    #3f3f46 55%,
+    #71717a 100%
+  );
+
+  --primary-fg: #ffffff;
+  --danger-text: #dc2626;
+  --danger-border: rgba(220, 38, 38, 0.3);
+  --danger-bg: rgba(220, 38, 38, 0.08);
+  --focus: #09090b;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
+/* ── Gradient Intensity ────────────────────────────────── */
+[data-gradient='subtle'] {
+  --gradient-opacity: 0.3;
+}
+[data-gradient='standard'] {
+  --gradient-opacity: 0.75;
+}
+[data-gradient='bold'] {
+  --gradient-opacity: 1;
+}
+
+/* ── UI Text Size ──────────────────────────────────────── */
+[data-text-size='small'] {
+  --ui-scale: 0.92;
+}
+[data-text-size='default'] {
+  --ui-scale: 1;
+}
+[data-text-size='large'] {
+  --ui-scale: 1.1;
+}
+
+/* ── Conversation Density ──────────────────────────────── */
+[data-density='comfortable'] {
+  --msg-gap: 1.55rem;
+}
+[data-density='compact'] {
+  --msg-gap: 0.95rem;
+}
+
+/* ── Content Width ─────────────────────────────────────── */
+[data-width='focused'] {
+  --chat-max-width: 760px;
+}
+[data-width='wide'] {
+  --chat-max-width: 960px;
+}
+
+/* ── Quran Verse Size ──────────────────────────────────── */
+[data-quran-size='default'] {
+  --quran-scale: 1;
+}
+[data-quran-size='large'] {
+  --quran-scale: 1.18;
+}
+[data-quran-size='xlarge'] {
+  --quran-scale: 1.34;
+}
+
+/* ── High Contrast Mode ────────────────────────────────── */
+[data-high-contrast='true'] {
+  --border: #52525b;
+  --border-subtle: #3f3f46;
+  --border-strong: #a1a1aa;
+  --text-secondary: #f4f4f5;
+  --text-muted: #d4d4d8;
+}
+
+[data-theme='light'][data-high-contrast='true'] {
+  --border: #71717a;
+  --border-subtle: #a1a1aa;
+  --border-strong: #27272a;
+  --text-secondary: #09090b;
+  --text-muted: #27272a;
+}
+
+/* ── Reduced Motion Preference ─────────────────────────── */
+[data-reduced-motion='true'] *,
+[data-reduced-motion='true'] *::before,
+[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

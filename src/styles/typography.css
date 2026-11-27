@@ -1,0 +1,63 @@
+body {
+  font-family: var(--font-sans);
+  font-size: calc(1rem * var(--ui-scale));
+  line-height: 1.72;
+  color: var(--text);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Selective English display accent (Squada One) */
+.font-display-en {
+  font-family: var(--font-english);
+  letter-spacing: 0.03em;
+  font-weight: 400;
+}
+
+/* Dedicated Quranic Uthmani Typography (Amiri Quran — never Playpen Sans Arabic or Squada One) */
+.quran-text {
+  font-family: var(--font-quran);
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-size: calc(clamp(1.6rem, 3.2vw, 2.05rem) * var(--quran-scale));
+  line-height: 2.35;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: var(--text-quran);
+  text-align: center;
+  word-spacing: 0.06em;
+  overflow-wrap: break-word;
+  user-select: text;
+}
+
+.quran-text-compact {
+  font-family: var(--font-quran);
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-size: calc(clamp(1.25rem, 2.2vw, 1.5rem) * var(--quran-scale));
+  line-height: 2.15;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: var(--text-quran);
+  user-select: text;
+}
+
+/* Ordinary Arabic & Multilingual Tafsir Prose (Playpen Sans Arabic) */
+.tafsir-paragraph {
+  font-family: var(--font-sans);
+  font-size: calc(1.015rem * var(--ui-scale));
+  line-height: 1.92;
+  color: var(--text-secondary);
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.tafsir-paragraph + .tafsir-paragraph {
+  margin-block-start: 1.05rem;
+}
+
+[lang='ur'] .tafsir-paragraph {
+  line-height: 2.15;
+}

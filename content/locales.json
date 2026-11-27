@@ -1,0 +1,172 @@
+{
+  "locales": [
+    {
+      "id": "ar",
+      "label": "العربية الفصحى",
+      "nativeLabel": "العربية الفصحى",
+      "englishName": "Arabic (Modern Standard)",
+      "direction": "rtl",
+      "group": "arabic_standard",
+      "isDialect": false,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة", "فاتحة الكتاب", "أم الكتاب", "السبع المثاني"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم", "الآيه", "ايه"],
+      "tafsirTerms": ["تفسير", "التفسير", "التفسير الميسر", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "ar-EG",
+      "label": "العربية المصرية",
+      "nativeLabel": "العربية المصرية",
+      "englishName": "Egyptian Arabic",
+      "direction": "rtl",
+      "group": "arabic_dialect",
+      "isDialect": true,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة", "الفاتحه"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم", "ايه"],
+      "tafsirTerms": ["تفسير", "التفسير", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "ar-LB",
+      "label": "اللهجة الشامية",
+      "nativeLabel": "اللهجة الشامية",
+      "englishName": "Levantine Arabic",
+      "direction": "rtl",
+      "group": "arabic_dialect",
+      "isDialect": true,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم"],
+      "tafsirTerms": ["تفسير", "التفسير", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "ar-SA",
+      "label": "اللهجة الخليجية",
+      "nativeLabel": "اللهجة الخليجية",
+      "englishName": "Gulf Arabic",
+      "direction": "rtl",
+      "group": "arabic_dialect",
+      "isDialect": true,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم"],
+      "tafsirTerms": ["تفسير", "التفسير", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "ar-IQ",
+      "label": "اللهجة العراقية",
+      "nativeLabel": "اللهجة العراقية",
+      "englishName": "Iraqi Arabic",
+      "direction": "rtl",
+      "group": "arabic_dialect",
+      "isDialect": true,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم"],
+      "tafsirTerms": ["تفسير", "التفسير", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "ar-MA",
+      "label": "الدارجة المغربية",
+      "nativeLabel": "الدارجة المغربية",
+      "englishName": "Moroccan Darija",
+      "direction": "rtl",
+      "group": "arabic_dialect",
+      "isDialect": true,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم"],
+      "tafsirTerms": ["تفسير", "التفسير", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "ar-SD",
+      "label": "اللهجة السودانية",
+      "nativeLabel": "اللهجة السودانية",
+      "englishName": "Sudanese Arabic",
+      "direction": "rtl",
+      "group": "arabic_dialect",
+      "isDialect": true,
+      "surahAliases": ["الفاتحة", "سورة الفاتحة"],
+      "ayahTerms": ["آية", "اية", "الآية", "الاية", "رقم"],
+      "tafsirTerms": ["تفسير", "التفسير", "الميسر", "معنى", "شرح"]
+    },
+    {
+      "id": "en",
+      "label": "English",
+      "nativeLabel": "English",
+      "englishName": "English",
+      "direction": "ltr",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["al-fatiha", "al fatiha", "al-fatihah", "al fatihah", "fatiha", "fatihah", "the opening"],
+      "ayahTerms": ["surah", "sura", "verse", "ayah", "aya", "number", "no"],
+      "tafsirTerms": ["tafsir", "tafsir al-muyassar", "al-muyassar", "muyassar", "meaning", "explanation"]
+    },
+    {
+      "id": "fr",
+      "label": "Français",
+      "nativeLabel": "Français",
+      "englishName": "French",
+      "direction": "ltr",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["al-fatiha", "al fatiha", "al-fatihah", "fatiha", "l'ouverture", "ouverture"],
+      "ayahTerms": ["sourate", "verset", "numéro", "numero"],
+      "tafsirTerms": ["tafsir", "explication", "sens"]
+    },
+    {
+      "id": "es",
+      "label": "Español",
+      "nativeLabel": "Español",
+      "englishName": "Spanish",
+      "direction": "ltr",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["al-fatiha", "al fatiha", "al-fatihah", "fatiha", "la apertura"],
+      "ayahTerms": ["sura", "surah", "aleya", "versículo", "versiculo", "número", "numero"],
+      "tafsirTerms": ["tafsir", "explicación", "explicacion", "significado"]
+    },
+    {
+      "id": "tr",
+      "label": "Türkçe",
+      "nativeLabel": "Türkçe",
+      "englishName": "Turkish",
+      "direction": "ltr",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["fatiha", "fâtiha", "fatiha suresi", "fâtiha suresi", "el-fatiha"],
+      "ayahTerms": ["suresi", "sure", "ayet", "âyet", "numara"],
+      "tafsirTerms": ["tefsir", "tefsiri", "açıklama", "aciklama", "anlam"]
+    },
+    {
+      "id": "ur",
+      "label": "اردو",
+      "nativeLabel": "اردو",
+      "englishName": "Urdu",
+      "direction": "rtl",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["الفاتحہ", "سورہ الفاتحہ", "سورۃ الفاتحہ", "فاتحہ"],
+      "ayahTerms": ["آیت", "آیت نمبر", "نمبر", "سورہ", "سورۃ"],
+      "tafsirTerms": ["تفسیر", "تفسیر میسر", "المیسر", "معنی", "تشریح"]
+    },
+    {
+      "id": "id",
+      "label": "Bahasa Indonesia",
+      "nativeLabel": "Bahasa Indonesia",
+      "englishName": "Indonesian",
+      "direction": "ltr",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["al-fatihah", "al fatihah", "fatihah", "al-fatiha"],
+      "ayahTerms": ["surah", "surat", "ayat", "nomor"],
+      "tafsirTerms": ["tafsir", "penjelasan", "arti", "makna"]
+    },
+    {
+      "id": "ms",
+      "label": "Bahasa Melayu",
+      "nativeLabel": "Bahasa Melayu",
+      "englishName": "Malay",
+      "direction": "ltr",
+      "group": "international",
+      "isDialect": false,
+      "surahAliases": ["al-fatihah", "al fatihah", "fatihah", "al-fatiha"],
+      "ayahTerms": ["surah", "ayat", "nombor"],
+      "tafsirTerms": ["tafsir", "penjelasan", "maksud", "makna"]
+    }
+  ]
+}
